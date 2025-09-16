@@ -1,0 +1,31 @@
+.root {
+  position: relative;
+}
+.input {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 8px 45px;
+  width: 300px;
+  border-radius: 12px;
+  font-size: 16px;
+  &:focus {
+    border: 1px solid rgba(0, 0, 0, 0.3);
+  }
+}
+.icon {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  left: 20px;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  opacity: 0.3;
+}
+.closeIcon {
+  width: 20px;
+  height: 20px;
+  transform: translate(-50%, -50%);
+  position: absolute;
+  top: 50%;
+  right: 0;
+  opacity: 0.2;
+}
